@@ -2,11 +2,11 @@ import pandas as pd
 import numpy as np
 
 data = {
-    'Client_ID':,
-    'Age':,
-    'Income_USD':,
-    'Loan_Amount_USD':,
-    'Term_Months':,
+    'Client_ID': list(range(101, 109)),
+    'Age': list((24, 35, 42, 29, 51, 38, 27, 45)),
+    'Income_USD': list((600, 1200, 1800, 750, 2500, 1400, 800, 1600)),
+    'Loan_Amount_USD': list((2000, 5000, 10000, 4000, 15000, 7000, 2500, 9000)),
+    'Term_Months': list((12, 24, 36, 24, 48, 36, 12, 36)),
     'Status': ['Paid', 'Paid', 'Active', 'Overdue', 'Paid', 'Active', 'Paid', 'Overdue']
 }
 
